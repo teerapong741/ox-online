@@ -1,0 +1,33 @@
+:root {
+  /* สีหลัก */
+  --color-bg: 0 0% 100%;
+  --color-fg: 222 47% 11%;
+  --color-muted: 215 16% 47%;
+  --color-primary: 221 83% 53%;
+  --color-primary-fg: 210 40% 98%;
+
+  /* พื้นหลังผิวต่างๆ */
+  --surface-1: 0 0% 100%;
+  --surface-2: 210 20% 98%;
+  --surface-3: 210 20% 96%;
+
+  /* รัศมี/เงา/ช่องไฟ */
+  --radius: 14px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* โหมดมืด */
+.dark {
+  /* สีหลัก */
+  --color-bg: 222 47% 6%;
+  --color-fg: 210 40% 98%;
+  --color-muted: 215 16% 70%;
+  --color-primary: 217 90% 60%;
+  --color-primary-fg: 222 47% 7%;
+
+  /* พื้นหลังผิวต่างๆ */
+  --surface-1: 222 47% 7%;
+  --surface-2: 222 47% 9%;
+  --surface-3: 222 47% 12%;
+}
